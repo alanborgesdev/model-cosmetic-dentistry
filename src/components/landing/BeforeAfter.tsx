@@ -1,23 +1,23 @@
-import { useState } from 'react';
-import antesImage from '/src/assets/antes.png';
-import depoisImage from '/src/assets/depois.png';
+import { useState } from "react";
+import antesImage from "/src/assets/antes.png";
+import depoisImage from "/src/assets/depois.png";
 
 const cases = [
     {
         id: 1,
-        treatment: 'Lentes de Contato Dental',
+        treatment: "Lentes de Contato Dental",
         beforeImage: antesImage,
         afterImage: depoisImage,
     },
     {
         id: 2,
-        treatment: 'Clareamento a Laser',
+        treatment: "Clareamento a Laser",
         beforeImage: antesImage,
         afterImage: depoisImage,
     },
     {
         id: 3,
-        treatment: 'Facetas em Porcelana',
+        treatment: "Facetas em Porcelana",
         beforeImage: antesImage,
         afterImage: depoisImage,
     },
@@ -32,14 +32,13 @@ export function BeforeAfter() {
             <div className="container">
                 <div className="text-center mb-16">
                     <span className="text-accent font-medium tracking-wider uppercase text-sm">
-                        Resultados Reais
+                        Exemplo de galeria
                     </span>
                     <h2 className="text-3xl md:text-4xl font-bold text-foreground mt-2">
                         Antes e Depois
                     </h2>
                     <p className="text-muted-foreground mt-4 max-w-2xl mx-auto">
-                        Confira algumas das transformações realizadas em nossa clínica. Cada sorriso
-                        é único e personalizado.
+                        Espaço para mostrar os casos da sua clínica.
                     </p>
                 </div>
 
@@ -51,8 +50,8 @@ export function BeforeAfter() {
                             onClick={() => setActiveCase(index)}
                             className={`px-6 py-3 rounded-full font-medium transition-all duration-300 ${
                                 activeCase === index
-                                    ? 'bg-primary text-primary-foreground shadow-card'
-                                    : 'bg-secondary text-secondary-foreground hover:bg-secondary/80'
+                                    ? "bg-primary text-primary-foreground shadow-card"
+                                    : "bg-secondary text-secondary-foreground hover:bg-secondary/80"
                             }`}
                         >
                             {item.treatment}
@@ -93,8 +92,8 @@ export function BeforeAfter() {
                     </div>
 
                     <p className="text-center text-muted-foreground mt-8 text-sm">
-                        * Resultados podem variar de acordo com cada paciente. As fotos são
-                        meramente ilustrativas.
+                        * Resultados podem variar de acordo com cada paciente.
+                        As fotos são meramente ilustrativas.
                     </p>
                 </div>
             </div>
